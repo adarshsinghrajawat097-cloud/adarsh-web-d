@@ -3,21 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>experiment 6</title>
     <style>
+        .old-rate{
+            color: grey;
+        }
+        .rate{
+            color: green;
+        }
+        .product{
+            width: 300px;
+    border: 1px solid gray; 
+    border-radius: 8px;        
+    padding: 15px 15px;             
+    background-color: white;
+        }
+    
+        
         h1{
+            width: 100%;
             color: white;
             background-color: black;
             text-align: center;
         }
         body{
+            width: 100%;
             text-align: center;
-            border: 5px;
+            border: 5px solid black;
+            padding: 20px;
         }
+         button{
+            width: 100%;
+            color: white;
+            background-color: blue;
+            padding: 15px 100px;
+            border-radius: 10px;
+         }
     </style>
 </head>
 <body>
+    
+        
     <h1>ShopEasy</h1>
-    <img src="tshirt.jpeg" height="200" width="250">
+    <center>
+    <div class="product">
+    <img src="tshirt.jpeg" height="200" width="300">
+    <h2>Classical Cotton T-shirt</h2>
+    <p>Soft,breathable cotton Regular fit.Available in multiple color.</p>
+    <p class="rate">&#8377;799 <del class="old-rate">&#8377;1,199</del></p>
+    <button>Add To Cart</button>
+    </div>
+    </center>
 </body>
 </html>
